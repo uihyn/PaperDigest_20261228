@@ -1,0 +1,63 @@
+{
+ "version": "6.9",
+ "hitCount": 4,
+ "nextCursorMark": "AoJwgJ6t",
+ "request": {"queryString": "piRNA", "resultType": "core", "cursorMark": "*", "pageSize": 1000, "sort": "", "synonym": false},
+ "resultList": {"result": [
+  {
+   "id": "41500001", "source": "MED", "pmid": "41500001", "pmcid": "PMC12900001", "doi": "10.1093/nar/gkaf9001",
+   "title": "PRG-1 tolerates seed mismatches to survey the <i>C. elegans</i> germline transcriptome.",
+   "authorString": "Kim J, Lee HC, Mello CC.",
+   "authorList": {"author": [
+     {"fullName": "Kim J", "firstName": "Jiyoung", "lastName": "Kim", "initials": "J",
+      "authorAffiliationDetailsList": {"authorAffiliation": [
+       {"affiliation": "Department of Molecular Genetics and Cell Biology, University of Chicago, Chicago, IL 60637, USA. Electronic address: first.author@example.org."}]}},
+     {"fullName": "Lee HC", "firstName": "Hae-Chan", "lastName": "Lee", "initials": "HC",
+      "authorAffiliationDetailsList": {"authorAffiliation": [
+       {"affiliation": "Department of Molecular Genetics and Cell Biology, University of Chicago, Chicago, IL 60637, USA."}]}},
+     {"fullName": "Mello CC", "firstName": "Craig C", "lastName": "Mello", "initials": "CC",
+      "authorAffiliationDetailsList": {"authorAffiliation": [
+       {"affiliation": "RNA Therapeutics Institute, University of Massachusetts Chan Medical School, Worcester, MA 01605, USA."},
+       {"affiliation": "Howard Hughes Medical Institute, University of Massachusetts Chan Medical School, Worcester, MA 01605, USA."}]}}
+   ]},
+   "journalInfo": {"volume": "54", "journal": {"title": "Nucleic acids research", "medlineAbbreviation": "Nucleic Acids Res", "isoabbreviation": "Nucleic Acids Res", "issn": "0305-1048", "essn": "1362-4962"}},
+   "pubYear": "2026",
+   "abstractText": "Piwi-interacting RNAs (piRNAs) guide PIWI proteins to silence transposons. However, how piRNAs recognize their targets in <i>C. elegans</i> remains unclear. Here we show that PRG-1 tolerates mismatches in the seed region. We found that 22G-RNA amplification downstream of piRNA targeting requires MUT-16. Together, these results reveal flexible targeting rules for C. elegans piRNAs.",
+   "pubTypeList": {"pubType": ["research-article", "Journal Article"]},
+   "isOpenAccess": "Y", "inEPMC": "Y", "inPMC": "N",
+   "firstIndexDate": "2026-12-14", "firstPublicationDate": "2026-12-12"
+  },
+  {
+   "id": "PPR1100001", "source": "PPR", "doi": "10.1101/2026.12.10.701234",
+   "title": "C. elegans Argonautes are dynamic and modulate the trajectory of Orsay virus infection",
+   "authorList": {"author": [
+     {"fullName": "Castiglioni VG", "firstName": "Vanessa G", "lastName": "Castiglioni", "initials": "VG"},
+     {"fullName": "Claycomb JM", "firstName": "Julie M", "lastName": "Claycomb", "initials": "JM"}
+   ]},
+   "bookOrReportDetails": {"publisher": "bioRxiv", "yearOfPublication": 2026},
+   "pubYear": "2026",
+   "abstractText": "<h4>Background</h4><p>Viruses are often recognised and degraded by the RNA interference pathway and the Argonaute proteins.</p><h4>Results</h4><p>We found that several Argonautes relocalize during Orsay virus infection.</p>",
+   "pubTypeList": {"pubType": "Preprint"},
+   "firstIndexDate": "2026-12-14", "firstPublicationDate": "2026-12-10", "versionNumber": 1
+  },
+  {
+   "id": "41500002", "source": "MED", "pmid": "41500002",
+   "title": "piR-823 promotes tumor growth in hepatocellular carcinoma.",
+   "authorList": {"author": [{"fullName": "Wang X", "lastName": "Wang", "initials": "X"}]},
+   "journalInfo": {"journal": {"title": "Cancer letters", "medlineAbbreviation": "Cancer Lett"}},
+   "pubYear": "2026",
+   "abstractText": "piRNAs are dysregulated in cancer. We show that piR-823 promotes tumor growth in patients with hepatocellular carcinoma.",
+   "pubTypeList": {"pubType": ["Journal Article"]},
+   "firstIndexDate": "2026-12-15", "firstPublicationDate": "2026-12-14"
+  },
+  {
+   "id": "41500003", "source": "MED", "pmid": "41500003",
+   "title": "Correction to: PIWI proteins in the germline.",
+   "authorList": {"author": [{"fullName": "Doe A", "lastName": "Doe", "initials": "A"}]},
+   "journalInfo": {"journal": {"title": "Genes", "medlineAbbreviation": "Genes (Basel)"}},
+   "pubYear": "2026",
+   "pubTypeList": {"pubType": ["Published Erratum"]},
+   "firstIndexDate": "2026-12-15", "firstPublicationDate": "2026-12-14"
+  }
+ ]}
+}

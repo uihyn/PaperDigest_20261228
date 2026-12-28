@@ -1,0 +1,5 @@
+# 실행 기록(data 갈래)을 붙이는 자리
+.data/
+__pycache__/
+*.pyc
+preview/

@@ -1,0 +1,45 @@
+# paper-digest 설정: 메일 시각과 정기 메일 편수
+#   관심사(키워드·주목 저자·연구 요약)는 관심사.md 에, 메일 주소와 비밀번호는 GitHub Secrets 에 넣습니다.
+#   고칠 때 따옴표("")와 = 기호는 그대로 두세요. 고친 뒤 Actions → 논문 메일 → Run workflow → '점검' 으로 확인할 수 있습니다.
+
+timezone = "Asia/Seoul"
+send_time = "07:00"        # 매일·정기 메일을 보내는 시각 (06:50~07:10 사이. 더 바꾸려면 docs/사용법.md 의 '메일 시각 바꾸기')
+
+[daily]                    # 일일 새 논문: 매일 아침, 새로 들어온 관심 논문
+enabled = true
+max_cards = 15             # 카드로 보여 줄 최대 편수 (넘는 논문은 제목만)
+min_card_score = 3         # 관심사 점수(20점 만점)가 이보다 낮은 논문은 제목만
+send_when_empty = false    # 새 논문이 없는 날도 보낼지
+summaries = 10             # Claude 예약 작업이 하루에 요약할 최대 편수. 0 이면 요약하지 않음 (요약이 없는 날은 초록에서 고른 문장으로 보냄)
+
+[weekly]                   # 주간 주목 논문: 지난주 꼭 볼 논문 (Claude 평가·요약)
+enabled = true
+weekday = "월"
+papers = "2-5"
+
+[monthly]                  # 월간 주목 논문: 매달 1일, 지난달 꼭 볼 논문
+enabled = true
+papers = "3-10"
+
+[quarterly]                # 분기 주목 논문: 1·4·7·10월 1일, 지난 분기 꼭 볼 논문
+enabled = true
+papers = "10"
+
+[review]                   # 정기 메일의 Claude 평가·요약
+must_read_score = 7        # 꼭 볼 논문 기준 (Claude 0~10점). 넘는 논문이 모자라면 다음 점수 순으로 채움 (4점 이상만)
+wait_until = "18:00"       # 받는 날 이 시각까지 Claude 요약이 없으면 요약 없이 후보 메일을 먼저 보냄
+candidates = 40            # Claude 가 평가할 최대 후보 수
+full_text = 10             # 전문을 미리 받아 둘 상위 후보 수
+
+[search]
+first_run_days = 7         # 처음 실행과 시험 메일에서 며칠 전 논문부터 볼지
+preprints = true           # bioRxiv 등 프리프린트도 볼지
+
+[mail]
+sender_name = "논문 알리미" # 받은 메일에 보이는 보낸 사람 이름
+smtp_host = "smtp.gmail.com"
+smtp_port = 465
+
+[inbox]                    # 메일 창구: 보내는 Gmail 로 '키워드: …', '찾기: …' 메일을 보내면 관심사를 고치거나 찾아서 답장
+enabled = true             # 받는 사람(DIGEST_TO, 또는 INBOX_ALLOW)에서 온 메일만 읽음. 끄려면 false
+max_per_run = 10           # 한 번 실행에서 처리할 최대 메일 수
